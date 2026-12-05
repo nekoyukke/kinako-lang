@@ -1,2 +1,2 @@
 class Identifier:
-    pass
+    name:str

@@ -3,4 +3,4 @@ from dataclasses import dataclass
 from src.core.ast.stmt.stmt import Stmt
 
 @dataclass(frozen=True)
-class (Stmt):
+class StructStmt(Stmt):
